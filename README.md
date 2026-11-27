@@ -22,7 +22,7 @@ Product and business analyst with about a year of client-facing experience, incl
 ### 1. Airtel Prepaid Customer Retention
 **Skills:** BRD, FRD, user stories, UAT, RTM
 A retention study on Airtel's 2026 withdrawal of its Rs 299 prepaid plan, after reported churn rose from 2.6% to 2.9%. I worked through the problem in 11 steps and traced 5 business requirements to 8 UAT scenarios, so every requirement has a test.
-🔗 [ADD LINK]
+🔗 https://github.com/Khushi388-ai/airtel-prepaid-retention
 
 ### 2. IndiGo December 2025 Disruption: Stakeholder Conflicts and Prioritisation
 **Skills:** Stakeholder analysis, elicitation, MoSCoW prioritisation
