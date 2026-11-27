@@ -62,10 +62,11 @@ One business problem a day, each showing a different BA skill. Started 24 Nov 20
 
 | Day | Case | Skill shown | Links |
 |---|---|---|---|
-| 1 | Airtel prepaid retention | Problem analysis to UAT | [ADD LINK] |
+| 1 | Airtel prepaid retention | Problem analysis to UAT | [Repo](https://github.com/Khushi388-ai/airtel-prepaid-retention)] |
 | 2 | IndiGo disruption | Stakeholder conflicts and prioritisation | [Repo](https://github.com/Khushi388-ai/Indigo-stakeholder-conflict-case-study) |
-| 3 | Swiggy | Process mapping and bottleneck analysis | [ADD LINK] |
-| 4 to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
+| 3 | Swiggy | Process mapping and bottleneck analysis
+| 4 | Credit Card Funnel Case| process mapping (swimlane), funnel analysis and bottleneck testing. | [Repo](| [Repo](https://github.com/Khushi388-ai/airtel-prepaid-retention)] | |
+|5 to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
 
 ---
 
