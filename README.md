@@ -22,7 +22,7 @@ Product and business analyst with about a year of client-facing experience, incl
 ### 1. Airtel Prepaid Customer Retention
 **Skills:** BRD, FRD, user stories, UAT, RTM
 A retention study on Airtel's 2026 withdrawal of its Rs 299 prepaid plan, after reported churn rose from 2.6% to 2.9%. I worked through the problem in 11 steps and traced 5 business requirements to 8 UAT scenarios, so every requirement has a test.
-🔗 https://github.com/Khushi388-ai/airtel-prepaid-retention
+🔗 [Repository]https://github.com/Khushi388-ai/airtel-prepaid-retention
 
 ### 2. IndiGo December 2025 Disruption: Stakeholder Conflicts and Prioritisation
 **Skills:** Stakeholder analysis, elicitation, MoSCoW prioritisation
@@ -54,6 +54,12 @@ Analysis of why customers abandon carts before payment, covering cart, address, 
 A process review of an online order from checkout to delivery. I mapped the AS-IS and TO-BE flows, pinpointed failure points and recommended improvements.
 🔗 [Repository](https://github.com/Khushi388-ai/Ecommerce-order-management-process-analysis)
 
+### 8. Upi-cap-compliance-requirement
+**Skills:** Brd,frd,prd,nfrs.
+Day 5 of my 15-day BA challenge: a hypothetical requirements package (BRD, PRD, FRD, NFR, traceability) for a UPI app complying with NPCI's 30% market-share cap by 31 Dec 2026. Public information only.
+🔗 [Repository](https://github.com/Khushi388-ai/Upi-cap-compliance-requirements)
+
+
 ---
 
 ## 🗓️ 15-Day Business Analysis Case Study Challenge
@@ -66,7 +72,8 @@ One business problem a day, each showing a different BA skill. Started 24 Nov 20
 | 2 | IndiGo disruption | Stakeholder conflicts and prioritisation | [Repo](https://github.com/Khushi388-ai/Indigo-stakeholder-conflict-case-study) |
 | 3 | Swiggy | Process mapping and bottleneck analysis
 | 4 | Credit Card Funnel Case| process mapping (swimlane), funnel analysis and bottleneck testing. | [Repo](https://github.com/Khushi388-ai/Credit-card-funnel-case) |
-|5 to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
+| 5 |  Upi-cap-compliance-requirement | BRD,FRD,PRD,NFRD  [Repo](https://github.com/Khushi388-ai/Upi-cap-compliance-requirements) |
+6 to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
 
 ---
 
