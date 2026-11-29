@@ -59,6 +59,11 @@ A process review of an online order from checkout to delivery. I mapped the AS-I
 Day 5 of my 15-day BA challenge: a hypothetical requirements package (BRD, PRD, FRD, NFR, traceability) for a UPI app complying with NPCI's 30% market-share cap by 31 Dec 2026. Public information only.
 🔗 [Repository](https://github.com/Khushi388-ai/Upi-cap-compliance-requirements)
 
+### 9.Whatsapp-case-study
+**Skills:** User acceptance criteria, user story.
+Day 6 of my 15-day BA challenge:BA case study: user stories and Given/When/Then acceptance criteria for WhatsApp's new scheduled messages feature. 9 stories, edge cases, open questions, test ideas. Public information only.
+🔗 [Repository](https://github.com/Khushi388-ai/Whatsapp-case-study)
+
 
 ---
 
@@ -73,7 +78,9 @@ One business problem a day, each showing a different BA skill. Started 24 Nov 20
 | 3 | Swiggy | Process mapping and bottleneck analysis
 | 4 | Credit Card Funnel Case| process mapping (swimlane), funnel analysis and bottleneck testing. | [Repo](https://github.com/Khushi388-ai/Credit-card-funnel-case) |
 | 5 |  Upi-cap-compliance-requirement | BRD,FRD,PRD,NFRD | [Repo](https://github.com/Khushi388-ai/Upi-cap-compliance-requirements) |
-6 to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
+| 6 |  Whatsapp-case-study | User Story, Acceptance criteria | [Repo](https://github.com/Khushi388-ai/Whatsapp-case-study) |
+ 
+to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
 
 ---
 
