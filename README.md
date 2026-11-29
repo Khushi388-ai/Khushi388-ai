@@ -80,7 +80,7 @@ One business problem a day, each showing a different BA skill. Started 24 Nov 20
 | 5 |  Upi-cap-compliance-requirement | BRD,FRD,PRD,NFRD | [Repo](https://github.com/Khushi388-ai/Upi-cap-compliance-requirements) |
 | 6 |  Whatsapp-case-study | User Story, Acceptance criteria | [Repo](https://github.com/Khushi388-ai/Whatsapp-case-study) |
  
-to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
+|7 to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
 
 ---
 
