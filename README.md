@@ -91,6 +91,76 @@ One business problem a day, each showing a different BA skill. Started 24 Nov 20
 - Getting Started with Business Analytics, Simplilearn, Nov 2026
 - Business Analysis "A to Z" Masterclass, Udemy
 
+
+## 🧩 Skills
+
+### 📊 Business Analysis & Requirements
+- Business Analysis
+- Requirements Elicitation
+- Requirements Gathering & Analysis
+- Stakeholder Analysis
+- Stakeholder Management
+- Business Process Analysis
+- Gap Analysis
+- Problem Solving
+- Root Cause Analysis
+- Business Decision-Making
+
+### 📄 Business & Product Documentation
+- Business Requirements Document (BRD)
+- Functional Requirements Document (FRD)
+- Software Requirements Specification (SRS)
+- User Stories
+- Acceptance Criteria
+- Non-Functional Requirements (NFRs)
+- Requirements Traceability Matrix (RTM)
+- Use Cases
+- Process Flow Documentation
+
+### 🔄 Process & Product Analysis
+- AS-IS / TO-BE Process Mapping
+- Workflow Analysis
+- Process Improvement
+- Business Process Optimization
+- Product Analysis
+- Customer Journey Analysis
+- Bottleneck Analysis
+- Impact Analysis
+- Prioritization (MoSCoW)
+- Agile Product Backlog
+
+### 🚀 Agile & Project Delivery
+- Agile Methodology
+- Scrum Framework
+- Sprint Planning
+- Backlog Refinement
+- User Acceptance Testing (UAT)
+- Functional Testing
+- Regression Testing
+- Defect Tracking
+- Cross-functional Collaboration
+
+### 📈 Data & Analytical Skills
+- SQL
+- Data Analysis
+- Microsoft Excel
+- KPI Analysis
+- Data Validation
+- Dashboard Analysis
+- Data-driven Decision Making
+- Business Reporting
+
+### 🛠️ Tools
+- Jira
+- Confluence
+- Microsoft Excel
+- Power BI
+- GitHub
+- Postman
+- Microsoft Visio / Draw.io
+- Microsoft Word
+
+
 ---
 
 ## 📬 Let's connect
