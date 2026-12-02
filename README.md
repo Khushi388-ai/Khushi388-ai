@@ -64,6 +64,22 @@ Day 5 of my 15-day BA challenge: a hypothetical requirements package (BRD, PRD, 
 Day 6 of my 15-day BA challenge:BA case study: user stories and Given/When/Then acceptance criteria for WhatsApp's new scheduled messages feature. 9 stories, edge cases, open questions, test ideas. Public information only.
 🔗 [Repository](https://github.com/Khushi388-ai/Whatsapp-case-study)
 
+### 10.Niq connect Ai-case study
+**Skills:** AS IS,TO BE Process, epics, backlogs, use cases, user stories
+Day 7 of my 15-day BA challenge:BA case study:  A hypothetical business analyst role designs how interested companies become tracked CRM opportunities across regions and products. It includes 5 epics, 10 user stories with Given/When/Then, 2 use cases, a MoSCoW backlog, 8 UAT scenarios and a traceability matrix.
+🔗 [Repository](https://github.com/Khushi388-ai/-Day7-NIQ-ConnectAI-)
+
+### 11.ChangeRequest-FRD-Repo-Flipkart
+**Skills:** FRD:scope, systems impacted, assumptions, As-Is, To-Be, requirements by screen, open questions and process flow
+Day 8 of my 15-day BA challenge:BA case study: A Business Analysis case study on managing a change request for Flipkart's order delivery details. Covers as-is/to-be processes, stakeholder analysis, system impact assessment, FRD documentation, functional requirements, data-field mapping, validation rules, dependencies, and open questions for address and contact-number updates.
+🔗 [Repository](https://github.com/Khushi388-ai/ChangeRequest-FRD-Repo-Flipkart)
+
+### 12. UIDAI-Aadhaar-Email-UAT
+**Skills:** FRD:scope, systems impacted, assumptions, As-Is, To-Be, requirements by screen, open questions and process flow
+Day 9 of my 15-day BA challenge:Business Analysis case study focused on UAT planning and go-live sign-off for the UIDAI Aadhaar App's Email Add/Update feature. Covers stakeholder analysis, requirements, UAT scope, test scenarios, requirement traceability, defect prioritization, and release readiness decisions.
+🔗 [Repository](https://github.com/Khushi388-ai/UIDAI-Aadhaar-Email-UAT-Carousel-)
+
+
 
 ---
 
@@ -80,7 +96,10 @@ One business problem a day, each showing a different BA skill. Started 24 Nov 20
 | 5 |  Upi-cap-compliance-requirement | BRD,FRD,PRD,NFRD | [Repo](https://github.com/Khushi388-ai/Upi-cap-compliance-requirements) |
 | 6 |  Whatsapp-case-study | User Story, Acceptance criteria | [Repo](https://github.com/Khushi388-ai/Whatsapp-case-study) |
  
-|7 to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
+| 7 |   Day7-NIQ-ConnectAI | AS IS,TO BE Process, epics, backlogs, use cases, user stories | [Repo](https://github.com/Khushi388-ai/-Day7-NIQ-ConnectAI-) |
+| 8 |   Change Request-FRD-Repo-Flipkart | FRD, process flow | [Repo](https://github.com/Khushi388-ai/ChangeRequest-FRD-Repo-Flipkart) |
+| 9 |  UIDAI-Aadhaar-Email-UAT-Carousel | business-analysis uat-testing user-acceptance-testing requirements-analysis stakeholder-management requirement-traceability test-scenarios defect-management uidai aadhaar case-study | [Repo](https://github.com/Khushi388-ai/UIDAI-Aadhaar-Email-UAT-Carousel-) |
+|10 to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
 
 ---
 
