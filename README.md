@@ -1,6 +1,8 @@
 # Khushi Singh | Product & Business Analyst (QA background)
 
-Product and business analyst with about a year of client-facing experience, including banking. I write BRDs, FRDs and use cases, run UAT with client stakeholders, and analyse data with SQL, Excel and Power BI.
+Business Analyst with approximately one year of client-facing experience in SaaS quality assurance, requirements validation and product delivery. Experienced in collaborating with product managers, developers and enterprise stakeholders to understand business needs, identify gaps, validate solutions and support release readiness.
+
+Building practical expertise in BRD/FRD documentation, stakeholder analysis, process mapping, user stories, acceptance criteria, UAT and data-driven business analysis.
 
 📍 Gurgaon, India | 📧 k.khushisingh2810@gmail.com | 💼 [LinkedIn](https://www.linkedin.com/in/khushi-singh-95017427a/)
 
