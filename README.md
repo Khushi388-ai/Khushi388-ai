@@ -95,7 +95,6 @@ One business problem a day, each showing a different BA skill. Started 24 Nov 20
 | 4 | Credit Card Funnel Case| process mapping (swimlane), funnel analysis and bottleneck testing. | [Repo](https://github.com/Khushi388-ai/Credit-card-funnel-case) |
 | 5 |  Upi-cap-compliance-requirement | BRD,FRD,PRD,NFRD | [Repo](https://github.com/Khushi388-ai/Upi-cap-compliance-requirements) |
 | 6 |  Whatsapp-case-study | User Story, Acceptance criteria | [Repo](https://github.com/Khushi388-ai/Whatsapp-case-study) |
- 
 | 7 |   Day7-NIQ-ConnectAI | AS IS,TO BE Process, epics, backlogs, use cases, user stories | [Repo](https://github.com/Khushi388-ai/-Day7-NIQ-ConnectAI-) |
 | 8 |   Change Request-FRD-Repo-Flipkart | FRD, process flow | [Repo](https://github.com/Khushi388-ai/ChangeRequest-FRD-Repo-Flipkart) |
 | 9 |  UIDAI-Aadhaar-Email-UAT-Carousel | business-analysis uat-testing user-acceptance-testing requirements-analysis stakeholder-management requirement-traceability test-scenarios defect-management uidai aadhaar case-study | [Repo](https://github.com/Khushi388-ai/UIDAI-Aadhaar-Email-UAT-Carousel-) |
