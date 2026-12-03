@@ -81,6 +81,11 @@ Day 8 of my 15-day BA challenge:BA case study: A Business Analysis case study on
 Day 9 of my 15-day BA challenge:Business Analysis case study focused on UAT planning and go-live sign-off for the UIDAI Aadhaar App's Email Add/Update feature. Covers stakeholder analysis, requirements, UAT scope, test scenarios, requirement traceability, defect prioritization, and release readiness decisions.
 🔗 [Repository](https://github.com/Khushi388-ai/UIDAI-Aadhaar-Email-UAT-Carousel-)
 
+### 13. day10-raid-log-upi-tap-and-pay
+**Skills:** business-analysis raid-log risk-management upi fintech case-study
+Day 10 of my BA skill challenge: a RAID log with owners for a hypothetical UPI Tap & Pay launch, using PhonePe as the example.
+🔗 [Repository](https://github.com/Khushi388-ai/day10-raid-log-upi-tap-and-pay)
+
 
 
 ---
@@ -100,7 +105,8 @@ One business problem a day, each showing a different BA skill. Started 24 Nov 20
 | 7 |   Day7-NIQ-ConnectAI | AS IS,TO BE Process, epics, backlogs, use cases, user stories | [Repo](https://github.com/Khushi388-ai/-Day7-NIQ-ConnectAI-) |
 | 8 |   Change Request-FRD-Repo-Flipkart | FRD, process flow | [Repo](https://github.com/Khushi388-ai/ChangeRequest-FRD-Repo-Flipkart) |
 | 9 |  UIDAI-Aadhaar-Email-UAT-Carousel | business-analysis uat-testing user-acceptance-testing requirements-analysis stakeholder-management requirement-traceability test-scenarios defect-management uidai aadhaar case-study | [Repo](https://github.com/Khushi388-ai/UIDAI-Aadhaar-Email-UAT-Carousel-) |
-|10 to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
+| 10 | raid-log-upi-tap-and-pay | business-analysis raid-log risk-management upi fintech case-study | [Repo](https://github.com/Khushi388-ai/day10-raid-log-upi-tap-and-pay) |
+|11 to 15 | Coming soon | BRD, FRD, user stories, Agile backlog, data-driven decisions, change requests, UAT, risks and more | |
 
 ---
 
